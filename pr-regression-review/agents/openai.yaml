@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR 增量回归检视"
+  short_description: "检视最新 PR 引入的可验证问题，给出可直接复制的中文意见，支持复检与答辩"
+  default_prompt: "请用 $pr-regression-review 检视这个 PR 的最新改动，只列本次引入的问题，没有发现就直接说明。"

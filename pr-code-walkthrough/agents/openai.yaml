@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR 代码讲解与评审汇报"
+  short_description: "从最终提交梳理设计背景、文件阅读顺序和源码证据，生成离线评审汇报"
+  default_prompt: "使用 $pr-code-walkthrough，把这个 PR 或提交范围做成评审汇报 HTML，用一个具体例子讲清每处改动的原因，并列出打开文件和阅读函数的顺序。"
