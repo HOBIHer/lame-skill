@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitCode PR 检视意见复核（最高Review）"
+  short_description: "对照 PR 权威源码逐条复核已有行级检视意见，筛出误报与有风险的建议并安全回帖纠偏"
+  default_prompt: "使用 $gitcode-review-audit 复核这个 GitCode PR 上已有的行级检视意见，逐条对照源码核验真伪与修复建议质量，输出完整复核报告和待回复预览。"
